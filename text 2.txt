@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivade Sales & Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#1e3c72,#2a5298);
+    color:white;
+    padding:25px 15px;
+    text-align:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header p{
+    font-size:14px;
+    margin-top:5px;
+}
+
+nav{
+    background:#111;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#28a745;
+}
+
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.hero{
+    background:white;
+}
+
+.hero h2{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.button{
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px;
+    background:#28a745;
+    color:white;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.button:hover{
+    background:#1e7e34;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.contact-box{
+    background:white;
+    padding:30px;
+    max-width:600px;
+    margin:auto;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form button{
+    width:100%;
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-weight:600;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .products{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shivade Sales & Services</h1>
+    <p>Computers | Electronics | Home Appliances | Installations</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to Shivade Sales & Services</h2>
+    <p>आपल्या विश्वासाचे इलेक्ट्रॉनिक्स आणि सर्विस सेंटर</p>
+    <a href="#contact" class="button">Order Online</a>
+    <a href="https://wa.me/917769967165" class="button">WhatsApp Now</a>
+</section>
+
+<section id="products">
+    <h2>Our Products & Services</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>Computers & Printers</h3>
+            <p>Sales & Service Available</p>
+        </div>
+
+        <div class="card">
+            <h3>CCTV Installation</h3>
+            <p>Home & Office Security Solutions</p>
+        </div>
+
+        <div class="card">
+            <h3>Fans & Coolers</h3>
+            <p>All Types Available</p>
+        </div>
+
+        <div class="card">
+            <h3>AC & Geyser</h3>
+            <p>Sales & Installation</p>
+        </div>
+
+        <div class="card">
+            <h3>Mixer Grinder</h3>
+            <p>Best Brands Available</p>
+        </div>
+
+        <div class="card">
+            <h3>Washing Machine</h3>
+            <p>Fully & Semi Automatic</p>
+        </div>
+
+        <div class="card">
+            <h3>Gas Geyser</h3>
+            <p>Energy Efficient Models</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile Phones</h3>
+            <p>Latest Models & Accessories</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <p><strong>Proprietor:</strong> Mr. Suraj Shivade</p>
+        <p><strong>Mobile:</strong> 07769967165</p>
+        <p><strong>Address:</strong> Near Ganesh Talkies, Ramanandnagar, Kirloskarwadi</p>
+
+        <h3 style="margin-top:20px;">Send Inquiry</h3>
+
+        <form action="https://formsubmit.co/your-email@gmail.com" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="phone" placeholder="Your Mobile Number" required>
+            <textarea name="message" rows="4" placeholder="Your Requirement" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <a href="https://wa.me/917769967165" class="button">Chat on WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Shivade Sales & Services | All Rights Reserved
+</footer>
+
+</body>
+</html>
